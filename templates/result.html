@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing Test Results</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+    <h2>Typing Test Results</h2>
+
+    <p><b>Random_text:</b> {{results.random_text}}</p>
+
+    <div style="border:1px solid green; padding:10px; margin-top:20px;">
+        <p>Typed Words: {{ results.typed_text }}</p>
+        <p>Correct Words: {{ results.correct_words }}</p>
+        <p>Accuracy: {{ results.accuracy }}%</p>
+        <p>Time Taken: {{ results.time_taken }} seconds</p>
+        <p>Speed: {{ results.wpm }} WPM</p>
+    </div>
+
+    <br>
+    <a href="/">Try Again</a>
+
+    
+</body>
+</html>

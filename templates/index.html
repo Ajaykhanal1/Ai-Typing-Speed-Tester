@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Typing Speed Tester</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+    <h2>AI Typing Speed Test</h2>
+
+    <p><b>Type the text below:</b></p>
+    <p style="border:1px solid black; padding:10px;">{{ random_text }}</p>
+
+    <form action="/result" method="post">
+        <textarea name="typed_text" rows="5" cols="60" placeholder="Start typing here..." required></textarea><br><br>
+        <input type="hidden" name="start_time" value="{{ start_time }}">
+        <input type="hidden" name="random_text" value="{{ random_text }}">
+        <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>
